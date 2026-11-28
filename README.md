@@ -21,7 +21,7 @@ I consult through BobbyEncoded Inc. and ship my own iOS and Android apps.
 
 ### Now
 
-- **Production AI Agents in Python and C#**: a hands-on course I'm building while I learn. The code is public at [github.com/bobby-encoded](https://github.com/bobby-encoded).
+- **Building AI Agents in Python and C#**: a hands-on course I'm building while I learn. The code is public at [github.com/bobby-encoded](https://github.com/bobby-encoded).
 - **[The Decode](https://www.bobbyencoded.com/newsletter)**: a weekly email on the AI and developer news worth your time.
 
 ### Apps I've built and shipped
